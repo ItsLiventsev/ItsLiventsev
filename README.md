@@ -36,7 +36,6 @@ tools          vs code · vim · arduino · photoshop · illustrator · premiere
 - [доска · демоэкзамен / board · demo exam](https://boards.yandex.ru/whiteboard/?hash=b0700d9021371eb66e768c45777dd79d)
 - [доска · уп.01 / board · up.01](https://boards.yandex.ru/whiteboard/?hash=3c1973643fe7db52a48d557e242fa763)
 - [юниоры · juniors1](https://itsliventsev.github.io/netsys_drive/)
-- 
 ---
 
 ## // contact · контакты
