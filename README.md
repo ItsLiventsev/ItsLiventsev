@@ -35,7 +35,7 @@ tools          vs code · vim · arduino · photoshop · illustrator · premiere
 - [демоэкзамен / demo exam](https://buildin.ai/itsliventsev/share/d073da4b-01a4-491c-9e01-22f0dfc31ac0)
 - [доска · демоэкзамен / board · demo exam](https://boards.yandex.ru/whiteboard/?hash=b0700d9021371eb66e768c45777dd79d)
 - [доска · уп.01 / board · up.01](https://boards.yandex.ru/whiteboard/?hash=3c1973643fe7db52a48d557e242fa763)
-- [юниоры · juniors1](https://itsliventsev.github.io/netsys_drive/)
+- [юниоры · juniors](https://itsliventsev.github.io/netsys_drive/)
 ---
 
 ## // contact · контакты
